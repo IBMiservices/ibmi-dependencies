@@ -12,5 +12,8 @@
   "tgtCcsid": "*JOB",
   "extensions": {},
   "buildCommand": "makei build",
-  "compileCommand": "makei compile -f {filename}"
+  "compileCommand": "makei compile -f {filename}",
+  "postUsrlibl": [
+    "olivier2"
+  ]
 }
